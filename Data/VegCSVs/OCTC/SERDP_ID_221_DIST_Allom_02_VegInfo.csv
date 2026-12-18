@@ -1,0 +1,2 @@
+"Site","Plot","Treatment","Harvest","ImageSet","HeightMin_m","HeightMax_m","HeightMean_m","HeightSTD_m","VoxVol_cm3","HullVol_m3","CanopyArea_cm2"
+"OCTC","221","Disturbance","Y","02",0.02,0.343,0.104,0.063,1817,0.293,16009

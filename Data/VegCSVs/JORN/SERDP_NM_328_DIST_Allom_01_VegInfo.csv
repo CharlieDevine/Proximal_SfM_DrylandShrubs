@@ -1,0 +1,2 @@
+"Site","Plot","Treatment","Harvest","ImageSet","HeightMin_m","HeightMax_m","HeightMean_m","HeightSTD_m","VoxVol_cm3","HullVol_m3","CanopyArea_cm2"
+"JORN","328","Disturbance","Y","01",0.02,0.767,0.22,0.124,8918,1.801,38262
